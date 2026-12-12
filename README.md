@@ -10,11 +10,15 @@
 <p>
   <a href="https://github.com/fayizfaizal"><img src="https://img.shields.io/badge/GitHub-101827?style=for-the-badge&logo=github&logoColor=42D9E8" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/fayiz-faizal007/"><img src="https://img.shields.io/badge/LinkedIn-101827?style=for-the-badge&logo=linkedin&logoColor=42D9E8" alt="LinkedIn" /></a>
-  <a href="https://www.cloudskillsboost.google/"><img src="https://img.shields.io/badge/Google_Cloud-101827?style=for-the-badge&logo=googlecloud&logoColor=FFB86B" alt="Google Cloud learning" /></a>
+  <a href="https://www.skills.google/public_profiles/52acc146-27a4-4d76-a1f2-a5b11e4d1553"><img src="https://img.shields.io/badge/Google_Cloud-101827?style=for-the-badge&logo=googlecloud&logoColor=FFB86B" alt="Google Cloud learning" /></a>
 </p>
 
 **Computer Science undergraduate at CUSAT · Kerala, India**
-
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/52acc146-27a4-4d76-a1f2-a5b11e4d1553">
+    <img src="https://capsule-render.vercel.app/api?type=soft&height=55&color=0:173B4A,100:42D9E8&text=GOOGLE%20CLOUD%20ARCADE%20%7C%20TROOPER%20%7C%2050%20POINTS&fontColor=FFFFFF&fontSize=17&fontAlignY=55" width="85%" alt="Google Cloud Arcade Facilitator Trooper Tier - 50 Points" />
+  </a>
+</p>
 </div>
 
 ---
@@ -54,7 +58,7 @@ I'm early in my engineering journey, so this section distinguishes active learni
       <p><strong>Status:</strong> In progress</p>
       <p>Practising cloud concepts and hands-on labs through Google Cloud learning activities.</p>
       <p><code> Google Cloud </code> <code> Cloud Fundamentals </code></p>
-      <p><a href="https://www.cloudskillsboost.google/">Learning platform →</a></p>
+      <p><a href="https://www.skills.google/public_profiles/52acc146-27a4-4d76-a1f2-a5b11e4d1553">Learning profile →</a></p>
     </td>
   </tr>
   <tr>
@@ -92,6 +96,37 @@ These are my current learning areas, not a claim of professional-level proficien
 | Cloud | Google Cloud learning and cloud fundamentals |
 | AI | AI concepts and responsible use of AI development tools |
 
+---
+
+## `achievements_credentials` — Achievements & Certifications
+
+### Google Cloud Arcade Facilitator 2026
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Cloud_Arcade-Trooper-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Points-50-42D9E8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Swag-Eligible-FFB86B?style=for-the-badge" />
+</p>
+
+- Participating in the Google Cloud Arcade Facilitator Program 2026.
+- Achieved Trooper tier with 50 points.
+- Eligible for program swag.
+- Actively learning through Google Cloud labs, games and skill badges.
+
+**[View my Google Cloud learning profile](https://www.skills.google/public_profiles/52acc146-27a4-4d76-a1f2-a5b11e4d1553)**
+
+### Certifications & Learning Credentials
+
+Explore my verified learning achievements and certifications:
+
+<p align="center">
+  <a href="https://www.credly.com/users/fayiz-faizal">
+    <img src="https://img.shields.io/badge/Credly-View%20Verified%20Badges-FF6B35?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/fayiz-faizal007/">
+    <img src="https://img.shields.io/badge/LinkedIn-Certifications-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 ---
 
 ## `the_road_ahead` — Future goals
